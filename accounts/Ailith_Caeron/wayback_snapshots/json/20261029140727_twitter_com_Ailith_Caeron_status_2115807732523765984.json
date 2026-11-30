@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115081661419577345"
+      ],
+      "media_source_tweet_id": [
+        "2115534567444750596"
+      ]
+    },
+    "author_id": "1984436258962358273",
+    "conversation_id": "2115807732523765984",
+    "created_at": "2026-10-29T14:07:27.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T15:07:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115807732523765984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1774751593428398080",
+          "start": 3,
+          "username": "raccoonAuras"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/y8stQdfSaW",
+          "end": 41,
+          "expanded_url": "https://x.com/raccoonAuras/status/2115534567444750596/video/1",
+          "media_key": "13_2115081661419577345",
+          "start": 18,
+          "url": "https://t.co/y8stQdfSaW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115807732523765984",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2115081661419577345"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 363
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115534567444750596",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @raccoonAuras: https://t.co/y8stQdfSaW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15233,
+        "height": 384,
+        "media_key": "13_2115081661419577345",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115081661419577345/img/Nowxkb391T6H0cE2.jpg",
+        "public_metrics": {
+          "view_count": 9241
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115081661419577345/vid/avc1/348x270/H2dJQhSNHBTbxwMF.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115081661419577345/vid/avc1/496x384/_wCpYmAOmE8BRm_Q.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115081661419577345/pl/Rrce6sNkn5hto8m9.m3u8?v=cfc"
+          }
+        ],
+        "width": 496
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115081661419577345"
+          ],
+          "media_source_tweet_id": [
+            "2115534567444750596"
+          ]
+        },
+        "author_id": "1984436258962358273",
+        "conversation_id": "2115807732523765984",
+        "created_at": "2026-10-29T14:07:27.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:07:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115807732523765984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1774751593428398080",
+              "start": 3,
+              "username": "raccoonAuras"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/y8stQdfSaW",
+              "end": 41,
+              "expanded_url": "https://x.com/raccoonAuras/status/2115534567444750596/video/1",
+              "media_key": "13_2115081661419577345",
+              "start": 18,
+              "url": "https://t.co/y8stQdfSaW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115807732523765984",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115081661419577345"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 363
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115534567444750596",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @raccoonAuras: https://t.co/y8stQdfSaW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115081661419577345"
+          ]
+        },
+        "author_id": "1774751593428398080",
+        "conversation_id": "2115534567444750596",
+        "created_at": "2026-10-28T20:02:00.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T21:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115534567444750596"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/y8stQdfSaW",
+              "end": 23,
+              "expanded_url": "https://x.com/raccoonAuras/status/2115534567444750596/video/1",
+              "media_key": "13_2115081661419577345",
+              "start": 0,
+              "url": "https://t.co/y8stQdfSaW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115534567444750596",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115081661419577345"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 235,
+          "impression_count": 28770,
+          "like_count": 1837,
+          "quote_count": 30,
+          "reply_count": 3,
+          "retweet_count": 363
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/y8stQdfSaW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T01:44:17.000Z",
+        "description": "休恋逝水。@shenxi_whale",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "shenxi_whale"
+              }
+            ]
+          }
+        },
+        "id": "1984436258962358273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115807732523765984",
+        "name": "我决定作为浣熊度过一生",
+        "pinned_tweet_id": "2058970491638153390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984436258962358273/1761961687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103851010137772032/MwVwKOMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 973,
+          "following_count": 343,
+          "like_count": 13322,
+          "listed_count": 1,
+          "media_count": 660,
+          "tweet_count": 3763
+        },
+        "url": "",
+        "username": "Ailith_Caeron",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-01T10:52:46.000Z",
+        "description": "Even raccoon can confuse “us”",
+        "id": "1774751593428398080",
+        "is_identity_verified": false,
+        "location": "🔔",
+        "most_recent_tweet_id": "2115806861912084813",
+        "name": "raccoon with confusing auras",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1774751593428398080/1749712592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1904315840419487744/Pwi78XuK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28111,
+          "following_count": 13,
+          "like_count": 13652,
+          "listed_count": 74,
+          "media_count": 15815,
+          "tweet_count": 16721
+        },
+        "url": "",
+        "username": "raccoonAuras",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

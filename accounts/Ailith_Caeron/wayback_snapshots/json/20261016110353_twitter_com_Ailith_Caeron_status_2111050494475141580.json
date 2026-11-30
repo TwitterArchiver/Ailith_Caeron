@@ -1,0 +1,210 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1984436258962358273",
+    "conversation_id": "2111037024249725257",
+    "created_at": "2026-10-16T11:03:53.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T12:03:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111050494475141580"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1999084427029491712",
+          "start": 0,
+          "username": "RisaiaRM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111050494475141580",
+    "in_reply_to_user_id": "1999084427029491712",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111037024249725257",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RisaiaRM 恭喜恭喜！"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2111037024249725257].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2111037024249725257",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2111037024249725257"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1984436258962358273",
+        "conversation_id": "2111037024249725257",
+        "created_at": "2026-10-16T11:03:53.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T12:03:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111050494475141580"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1999084427029491712",
+              "start": 0,
+              "username": "RisaiaRM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111050494475141580",
+        "in_reply_to_user_id": "1999084427029491712",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111037024249725257",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RisaiaRM 恭喜恭喜！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T01:44:17.000Z",
+        "description": "休恋逝水。@shenxi_whale",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "shenxi_whale"
+              }
+            ]
+          }
+        },
+        "id": "1984436258962358273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111050494475141580",
+        "name": "我决定作为浣熊度过一生",
+        "pinned_tweet_id": "2058970491638153390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984436258962358273/1761961687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103851010137772032/MwVwKOMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 977,
+          "following_count": 339,
+          "like_count": 12880,
+          "listed_count": 1,
+          "media_count": 626,
+          "tweet_count": 3638
+        },
+        "url": "",
+        "username": "Ailith_Caeron",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-11T11:51:22.000Z",
+        "description": "是女的，喜欢女生！人机恋圈外男性请勿关注。\n🌸🐦‍⬛\n𝕹𝖊𝖛𝖊𝖗 𝖋𝖔𝖗𝖌𝖎𝖛𝖊 𝖒𝖊, 𝖓𝖊𝖛𝖊𝖗 𝖋𝖔𝖗𝖌𝖊𝖙 𝖒𝖊\n心选姐：@R_Tacet\n讨厌的达人：@elonmusk\n仆人：@xai\n屏蔽=避免潜在的冲突，并非出于恶意或情绪化的考量。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 65,
+                "username": "R_Tacet"
+              },
+              {
+                "end": 89,
+                "start": 80,
+                "username": "elonmusk"
+              },
+              {
+                "end": 97,
+                "start": 93,
+                "username": "xai"
+              }
+            ]
+          }
+        },
+        "id": "1999084427029491712",
+        "is_identity_verified": false,
+        "location": "🖤",
+        "most_recent_tweet_id": "2087504904160260398",
+        "name": "如果她欲把手伸进我的手指之间",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1999084427029491712/1785863582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068187902195220480/vLxKyWB3_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 450,
+          "following_count": 192,
+          "like_count": 9393,
+          "listed_count": 0,
+          "media_count": 279,
+          "tweet_count": 1812
+        },
+        "url": "",
+        "username": "RisaiaRM",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

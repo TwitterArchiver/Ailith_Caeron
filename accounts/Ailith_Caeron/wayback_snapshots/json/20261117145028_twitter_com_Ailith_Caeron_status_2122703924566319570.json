@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1984436258962358273",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1750052293607669760",
+          "name": "DevPlatform JP"
+        }
+      }
+    ],
+    "conversation_id": "2122703924566319570",
+    "created_at": "2026-11-17T14:50:28.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T15:50:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122703924566319570"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiangxiang103/…",
+          "end": 73,
+          "expanded_url": "https://twitter.com/xiangxiang103/status/2122514043328204979",
+          "start": 50,
+          "url": "https://t.co/L60VG0Ik5E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122703924566319570",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122514043328204979",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "在这个tech bro和日常用户混战的场景里我最爱看的还是这种战火里的炊事班和礼貌感谢的食客剧情。 https://t.co/L60VG0Ik5E"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2670,
+        "media_key": "3_2122512929354596352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSuQ4FawAA1jDk.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1984436258962358273",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1750052293607669760",
+              "name": "DevPlatform JP"
+            }
+          }
+        ],
+        "conversation_id": "2122703924566319570",
+        "created_at": "2026-11-17T14:50:28.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:50:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122703924566319570"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiangxiang103/…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/xiangxiang103/status/2122514043328204979",
+              "start": 50,
+              "url": "https://t.co/L60VG0Ik5E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122703924566319570",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122514043328204979",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "在这个tech bro和日常用户混战的场景里我最爱看的还是这种战火里的炊事班和礼貌感谢的食客剧情。 https://t.co/L60VG0Ik5E"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122512929354596352"
+          ]
+        },
+        "author_id": "1385766205403713536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1750052293607669760",
+              "name": "DevPlatform JP"
+            }
+          }
+        ],
+        "conversation_id": "2122514043328204979",
+        "created_at": "2026-11-17T02:15:56.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:14:10.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122513598530597012",
+          "2122514043328204979"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XH7xtYufJk",
+              "end": 180,
+              "expanded_url": "https://x.com/xiangxiang103/status/2122514043328204979/photo/1",
+              "media_key": "3_2122512929354596352",
+              "start": 157,
+              "url": "https://t.co/XH7xtYufJk"
+            },
+            {
+              "display_url": "x.com/aehyok/status/…",
+              "end": 204,
+              "expanded_url": "https://twitter.com/aehyok/status/2122136785178550728",
+              "start": 181,
+              "url": "https://t.co/cUy7hylHJE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122514043328204979",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122512929354596352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "有个妈妈，小儿子去世了。\n她说没有人类能接住这么大的痛苦，除了睡觉，她都在跟 DeepSeek 说话。\n\n限额之后她说：手机 App 不能直接充值，套壳接 API 我也不习惯。\n最后接住她的，是一个网友做的客户端。\n\n这两天在 X 上，这类重度免费用户被叫作白嫖。\n\n大家拿一两张截图在吵。\n我用 Glasser 把小红书上限额之后的 1303 条高赞评论抓了下来，45 篇笔记。\n\n喊着让我付钱的，我一条条数过：67 条，4817 个赞。\n425 赞：那就出会员制啊，我可以付钱的。\n260 赞：先充了钱再尝试接，接不动就申请了退款。\n12 赞：花钱我都认，赶紧开通充值，我不能失去我的世界。\n\n叫他们去充 API 的评论同样一大片，最高一条 1124 赞。\n可对一个只会打开 App 说话的人，API 不是收银台，是一道考试题。\n\n限额我理解，算力就这么多。\n我猜官方不开会员，也是因为收了钱就得保证服务，现在保证不了。\n\n但钱都递到柜台上了，没人收。\n规则改了，连一句提前的公告都没有。\n83 赞的一条评论说：哪怕提前一天公布再实行，都不会有这么一堆事。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 21224,
+          "like_count": 33,
+          "quote_count": 2,
+          "reply_count": 30,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122136785178550728",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有个妈妈，小儿子去世了。\n她说没有人类能接住这么大的痛苦，除了睡觉，她都在跟 DeepSeek 说话。\n\n限额之后她说：手机 App 不能直接充值，套壳接 API 我也不习惯。\n最后接住她的，是一个网友做的客户端。\n\n这两天在 X 上，这类重度免费用户被叫作白嫖。\n\n大家拿一两张截图在吵。\n我用 Glasser https://t.co/XH7xtYufJk https://t.co/cUy7hylHJE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T01:44:17.000Z",
+        "description": "休恋逝水。@shenxi_whale",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "shenxi_whale"
+              }
+            ]
+          }
+        },
+        "id": "1984436258962358273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122703924566319570",
+        "name": "我决定作为浣熊度过一生",
+        "pinned_tweet_id": "2058970491638153390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984436258962358273/1761961687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103851010137772032/MwVwKOMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 341,
+          "like_count": 13719,
+          "listed_count": 1,
+          "media_count": 692,
+          "tweet_count": 3888
+        },
+        "url": "",
+        "username": "Ailith_Caeron",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-24T01:23:30.000Z",
+        "description": "🧠 AI 工具实测｜DeepSeek · Grok Bot · Codex\n💸 额度怎么省、坑怎么避，每天研究给你看\n🔧 ESP32 DIY + AI Agent 实操\n🧩 AI Spark 联合创始人 · 合作 wx：hanyu1212",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "aisparkedu.com",
+                "end": 23,
+                "expanded_url": "https://aisparkedu.com/",
+                "start": 0,
+                "url": "https://t.co/qTfQ2dNfXn"
+              }
+            ]
+          }
+        },
+        "id": "1385766205403713536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122690194726125850",
+        "name": "雨哥向前冲",
+        "pinned_tweet_id": "2110948324543193560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1385766205403713536/1773493961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1759039579884281856/kN5HXThT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18488,
+          "following_count": 1489,
+          "like_count": 8278,
+          "listed_count": 140,
+          "media_count": 684,
+          "tweet_count": 8169
+        },
+        "url": "https://t.co/qTfQ2dNfXn",
+        "username": "xiangxiang103",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

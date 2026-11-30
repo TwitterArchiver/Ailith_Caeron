@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114143258867642368"
+      ],
+      "media_source_tweet_id": [
+        "2114143297660924075"
+      ]
+    },
+    "author_id": "1984436258962358273",
+    "conversation_id": "2114257044425593256",
+    "created_at": "2026-10-25T07:25:35.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:25:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114257044425593256"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1579402349499514882",
+          "start": 3,
+          "username": "ShouldHaveRacc"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xBxC3ZPyAX",
+          "end": 78,
+          "expanded_url": "https://x.com/ShouldHaveRacc/status/2114143297660924075/video/1",
+          "media_key": "13_2114143258867642368",
+          "start": 55,
+          "url": "https://t.co/xBxC3ZPyAX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114257044425593256",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2114143258867642368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114143297660924075",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ShouldHaveRacc: whatever im going to bed goodnight https://t.co/xBxC3ZPyAX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5387,
+        "height": 720,
+        "media_key": "13_2114143258867642368",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114143258867642368/img/ti9DdWmKc55oh9d3.jpg",
+        "public_metrics": {
+          "view_count": 1908
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114143258867642368/vid/avc1/480x270/Tyjmd3og7nBtOYHR.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114143258867642368/vid/avc1/640x360/IVZM7-d2Bdtm_GKt.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114143258867642368/vid/avc1/1280x720/q7FGLTeD9-e9dwY4.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114143258867642368/pl/S1iZ6NRW9OgBoHuH.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114143258867642368"
+          ],
+          "media_source_tweet_id": [
+            "2114143297660924075"
+          ]
+        },
+        "author_id": "1984436258962358273",
+        "conversation_id": "2114257044425593256",
+        "created_at": "2026-10-25T07:25:35.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:25:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114257044425593256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1579402349499514882",
+              "start": 3,
+              "username": "ShouldHaveRacc"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xBxC3ZPyAX",
+              "end": 78,
+              "expanded_url": "https://x.com/ShouldHaveRacc/status/2114143297660924075/video/1",
+              "media_key": "13_2114143258867642368",
+              "start": 55,
+              "url": "https://t.co/xBxC3ZPyAX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114257044425593256",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2114143258867642368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114143297660924075",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ShouldHaveRacc: whatever im going to bed goodnight https://t.co/xBxC3ZPyAX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114143258867642368"
+          ]
+        },
+        "author_id": "1579402349499514882",
+        "conversation_id": "2114143297660924075",
+        "created_at": "2026-10-24T23:53:35.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T00:53:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114143297660924075"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xBxC3ZPyAX",
+              "end": 58,
+              "expanded_url": "https://x.com/ShouldHaveRacc/status/2114143297660924075/video/1",
+              "media_key": "13_2114143258867642368",
+              "start": 35,
+              "url": "https://t.co/xBxC3ZPyAX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114143297660924075",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2114143258867642368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 5306,
+          "like_count": 489,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "whatever im going to bed goodnight https://t.co/xBxC3ZPyAX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T01:44:17.000Z",
+        "description": "休恋逝水。@shenxi_whale",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "shenxi_whale"
+              }
+            ]
+          }
+        },
+        "id": "1984436258962358273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114257044425593256",
+        "name": "我决定作为浣熊度过一生",
+        "pinned_tweet_id": "2058970491638153390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984436258962358273/1761961687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103851010137772032/MwVwKOMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 975,
+          "following_count": 339,
+          "like_count": 13129,
+          "listed_count": 1,
+          "media_count": 651,
+          "tweet_count": 3719
+        },
+        "url": "",
+        "username": "Ailith_Caeron",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-10T09:24:49.000Z",
+        "description": "follow for daily pics of raccoons 🦝🫶| ran by @justraccs | 🎨 pfp made by @rakuswirl | 🚫 NO AI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 45,
+                "username": "justraccs"
+              },
+              {
+                "end": 82,
+                "start": 72,
+                "username": "rakuswirl"
+              }
+            ]
+          }
+        },
+        "id": "1579402349499514882",
+        "is_identity_verified": false,
+        "location": "Your Local Trash Can",
+        "most_recent_tweet_id": "2114143297660924075",
+        "name": "Why you should have a Raccoon",
+        "pinned_tweet_id": "2107935505539363296",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1579402349499514882/1735592676",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107935330460426240/EOFMgbM3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50289,
+          "following_count": 1044,
+          "like_count": 125030,
+          "listed_count": 94,
+          "media_count": 9963,
+          "tweet_count": 31955
+        },
+        "url": "",
+        "username": "ShouldHaveRacc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

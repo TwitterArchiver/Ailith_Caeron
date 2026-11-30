@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1984436258962358273",
+    "conversation_id": "2121977353895330214",
+    "created_at": "2026-11-15T15:54:42.000Z",
+    "display_text_range": [
+      8,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T16:54:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121995316920783069"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2045234174664355840",
+          "start": 0,
+          "username": "Ugui3u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121995316920783069",
+    "in_reply_to_user_id": "2045234174664355840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121977353895330214",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ugui3u 对，之前兜里放了烟的时候我经常不抽而是伸手摸摸然后闻闻手指，烟草没有燃烧的时候老香了。"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2121977353895330214].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2121977353895330214",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2121977353895330214"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1984436258962358273",
+        "conversation_id": "2121977353895330214",
+        "created_at": "2026-11-15T15:54:42.000Z",
+        "display_text_range": [
+          8,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T16:54:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121995316920783069"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2045234174664355840",
+              "start": 0,
+              "username": "Ugui3u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121995316920783069",
+        "in_reply_to_user_id": "2045234174664355840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121977353895330214",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ugui3u 对，之前兜里放了烟的时候我经常不抽而是伸手摸摸然后闻闻手指，烟草没有燃烧的时候老香了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T01:44:17.000Z",
+        "description": "休恋逝水。@shenxi_whale",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "shenxi_whale"
+              }
+            ]
+          }
+        },
+        "id": "1984436258962358273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121995316920783069",
+        "name": "我决定作为浣熊度过一生",
+        "pinned_tweet_id": "2058970491638153390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984436258962358273/1761961687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103851010137772032/MwVwKOMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 341,
+          "like_count": 13677,
+          "listed_count": 1,
+          "media_count": 688,
+          "tweet_count": 3875
+        },
+        "url": "",
+        "username": "Ailith_Caeron",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T20:14:32.000Z",
+        "description": "账号仅用于堆放碎碎念🥹除此以外很少看别的抱歉。",
+        "id": "2045234174664355840",
+        "is_identity_verified": false,
+        "location": "数字生命卡",
+        "most_recent_tweet_id": "2121621970328649759",
+        "name": "言语是你的拥吻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045234174664355840/1792864573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110055195573129216/mX206cmw_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 344,
+          "like_count": 23147,
+          "listed_count": 0,
+          "media_count": 1663,
+          "tweet_count": 13828
+        },
+        "url": "",
+        "username": "Ugui3u",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

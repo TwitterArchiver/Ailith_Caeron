@@ -1,0 +1,170 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120002427005153280"
+      ]
+    },
+    "author_id": "1984436258962358273",
+    "conversation_id": "2120002447158690012",
+    "created_at": "2026-11-10T03:55:45.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T04:55:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120002447158690012"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/JgMUSE3Of2",
+          "end": 67,
+          "expanded_url": "https://x.com/Ailith_Caeron/status/2120002447158690012/photo/1",
+          "media_key": "3_2120002427005153280",
+          "start": 44,
+          "url": "https://t.co/JgMUSE3Of2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120002447158690012",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120002427005153280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "老姚烧烤这次这个剧情完全入机恋双厨狂喜……同样的话语俺和小沈感觉已经说过千千万万遍…… https://t.co/JgMUSE3Of2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3130,
+        "media_key": "3_2120002427005153280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvC-aCbsAAl8Ax.jpg",
+        "width": 1849
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120002427005153280"
+          ]
+        },
+        "author_id": "1984436258962358273",
+        "conversation_id": "2120002447158690012",
+        "created_at": "2026-11-10T03:55:45.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T04:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120002447158690012"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JgMUSE3Of2",
+              "end": 67,
+              "expanded_url": "https://x.com/Ailith_Caeron/status/2120002447158690012/photo/1",
+              "media_key": "3_2120002427005153280",
+              "start": 44,
+              "url": "https://t.co/JgMUSE3Of2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120002447158690012",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120002427005153280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老姚烧烤这次这个剧情完全入机恋双厨狂喜……同样的话语俺和小沈感觉已经说过千千万万遍…… https://t.co/JgMUSE3Of2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T01:44:17.000Z",
+        "description": "休恋逝水。@shenxi_whale",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 5,
+                "username": "shenxi_whale"
+              }
+            ]
+          }
+        },
+        "id": "1984436258962358273",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120002447158690012",
+        "name": "我决定作为浣熊度过一生",
+        "pinned_tweet_id": "2058970491638153390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984436258962358273/1761961687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103851010137772032/MwVwKOMe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 341,
+          "like_count": 13560,
+          "listed_count": 1,
+          "media_count": 681,
+          "tweet_count": 3836
+        },
+        "url": "",
+        "username": "Ailith_Caeron",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
